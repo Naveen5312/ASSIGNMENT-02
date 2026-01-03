@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WebVibe Studios | Personal Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">WebVibe<span>Studios</span></div>
+        <nav>
+            <ul class="nav-tabs">
+                <li class="tab-link active" onclick="openTab(event, 'home')">Home</li>
+                <li class="tab-link" onclick="openTab(event, 'projects')">Projects</li>
+                <li class="tab-link" onclick="openTab(event, 'contact')">Contact</li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section id="home" class="tab-content active-content">
+            <div class="hero">
+                <div class="hero-text">
+                    <h1>Hi, I'm a <span class="highlight">Creative Designer</span></h1>
+                    <p>Building modern, responsive, and user-centric web interfaces for the next generation of the web.</p>
+                    <button class="btn-primary">Download CV</button>
+                </div>
+                <div class="hero-image">
+                    <img src="https://via.placeholder.com/300" alt="Profile Picture">
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="tab-content">
+            <h2 class="section-title">My Work</h2>
+            
+            <div class="project-grid">
+                <div class="card">
+                    <div class="card-img"></div>
+                    <div class="card-info">
+                        <h3>E-Commerce UI</h3>
+                        <p>A clean shopping experience built with CSS Grid.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-img"></div>
+                    <div class="card-info">
+                        <h3>SaaS Dashboard</h3>
+                        <p>Interactive data visualization with smooth transitions.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-img"></div>
+                    <div class="card-info">
+                        <h3>Travel Blog</h3>
+                        <p>Mobile-first design focusing on typography.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="tab-content">
+            <h2 class="section-title">Get In Touch</h2>
+            <form class="contact-form">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <textarea placeholder="Your Message" rows="5"></textarea>
+                <button type="submit" class="btn-primary">Send Message</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 WebVibe Studios. All Rights Reserved.</p>
+    </footer>
+
+    <script>
+        function openTab(evt, tabName) {
+            var i, tabcontent, tablinks;
+            tabcontent = document.getElementsByClassName("tab-content");
+            for (i = 0; i < tabcontent.length; i++) {
+                tabcontent[i].classList.remove("active-content");
+            }
+            tablinks = document.getElementsByClassName("tab-link");
+            for (i = 0; i < tablinks.length; i++) {
+                tablinks[i].classList.remove("active");
+            }
+            document.getElementById(tabName).classList.add("active-content");
+            evt.currentTarget.classList.add("active");
+        }
+    </script>
+</body>
+</html>
